@@ -8,6 +8,13 @@ SECRET_KEY = config('SECRET_KEY', default='django-insecure-englishpro-ai-secret-
 DEBUG = config('DEBUG', default=True, cast=bool)
 ALLOWED_HOSTS = ['*']
 
+CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOW_CREDENTIALS = True
+CORS_ALLOWED_ORIGINS = [
+    "https://englishpro-ai.vercel.app",
+    "http://localhost:5173",
+]
+
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
